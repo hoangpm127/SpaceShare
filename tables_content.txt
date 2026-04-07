@@ -1,0 +1,84 @@
+=== TABLE 1 ===
+Định vị | Seat-first, venue-second	Cách tìm chỗ | Map + List/Stats	Số màn hình | 64 màn hình logic
+Bottom nav | Trang chủ • Tìm Chỗ • Phiên • Thông báo • Tôi	Phạm vi | B2C-first, sẵn sàng mở B2B pilot	Mục tiêu | Biến ghế trống thành doanh thu linh hoạt
+
+=== TABLE 2 ===
+Feature	Mô tả	Ưu tiên
+Seat-first discovery	Ưu tiên hiển thị số chỗ trống, tiện ích, trạng thái rảnh/bận/chờ và độ phù hợp thay vì tên quán.	MVP
+Map search	Tìm chỗ trên bản đồ với bán kính, bộ lọc nhanh và marker aggregate.	MVP
+List/Stats search	Tìm chỗ bằng danh sách thống kê để so sánh nhanh số chỗ, tiện ích, khoảng cách.	MVP
+AI recommendation	Gợi ý ghế/seat cluster phù hợp theo mục tiêu, vị trí, lịch sử và availability.	MVP+
+Booking & walk-in	Đặt trước hoặc walk-in bằng QR tại chỗ.	MVP
+Seat Switch	Đổi chỗ trong phiên, tính chênh lệch giá theo thời gian còn lại.	MVP+
+Space Wallet	Nạp tiền trước, thanh toán nhanh, nhận refund credit khi đổi chỗ hoặc huỷ.	MVP
+Navigation	Nút Chỉ đường tới location và hướng dẫn vào đúng zone/check-in.	MVP
+Ratings & reviews	Đánh giá wifi, tiếng ồn, ổ điện, ghế, riêng tư, đúng mô tả.	MVP
+Partner analytics	Heatmap, quota, zone performance, pricing insight.	Phase 2
+
+=== TABLE 3 ===
+#	Tên màn hình	Mục tiêu	Nội dung chính	CTA chính
+1	Splash Screen	Khởi động ứng dụng và nhận diện thương hiệu.	Logo, tagline, animation seat node.	Tiếp tục tự động
+2	Welcome / Intro	Giải thích ngắn giá trị sản phẩm.	3 slide: tìm chỗ, realtime, đặt/đổi chỗ.	Bắt đầu
+3	Permission Intro	Giải thích xin quyền vị trí/thông báo/camera.	Lý do sử dụng quyền.	Cho phép
+4	Sign Up / Login Entry	Chọn phương thức đăng nhập.	SĐT, Google, Apple, Email.	Đăng nhập / Đăng ký
+5	OTP Verification	Xác thực người dùng.	Nhập OTP, gửi lại mã.	Xác nhận
+6	Basic Profile Setup	Thiết lập thông tin cơ bản.	Tên, avatar, email.	Tiếp tục
+7	Preference Onboarding	Thu thập gu ngồi ban đầu cho AI.	Mục tiêu, tiện ích, vibe.	Lưu sở thích
+8	Home Location Setup	Khai báo vị trí thường dùng.	Nhà, công ty, trường, vị trí hay đến.	Hoàn tất
+9	Home Screen	Màn hình trung tâm truyền cảm hứng và điều hướng nhanh.	Câu chào; hero card Streak + số dư ví + số chỗ yêu thích; 3 shortcut: Quanh đây / Tìm Chỗ / Phiên của tôi; gợi ý nhanh theo ghế ngồi AI đã lọc; chỗ đã ngồi gần đây; gợi ý theo thói quen.	Mở Quanh đây / Tìm Chỗ / Phiên
+10	Search Input	Tìm theo từ khóa hoặc địa điểm.	Ô tìm kiếm, lịch sử tìm, gợi ý khu vực, vị trí sắp đến.	Chọn kết quả
+11	Map Search	Màn hình tìm chỗ chính trên bản đồ.	Map full screen, chip filter nhanh, slider bán kính, marker aggregate theo tiện ích + số chỗ, nút Bộ lọc.	Mở chi tiết / Chỉ đường / Đặt nhanh
+12	Map Filter Bottom Sheet	Bottom sheet lọc nâng cao trong màn Map.	Wifi, yên tĩnh, hút thuốc, 24/7, ổ điện, nhóm, riêng tư, vibe, price, time slot, loại chỗ.	Áp dụng lọc
+13	Map Result Bottom Sheet	Xem nhanh kết quả khi chạm điểm trên map.	Số tiện ích, số chỗ trống, tên quán, rảnh/bận/chờ, giá, ETA.	Chi tiết / Chỉ đường / Đặt nhanh
+14	List / Stats Search	Cách tìm chỗ thứ hai bằng danh sách thống kê.	Slider khoảng cách, bộ lọc, sort, card kết quả.	Mở chi tiết
+15	List Filter	Lọc sâu cho List mode.	Filter như map nhưng trình bày dạng form/list.	Áp dụng
+16	AI Suggestions	Tập hợp gợi ý phù hợp nhất với người dùng.	Gần nhất, hợp nhất, giá tốt nhất, đúng gu nhất.	Xem chi tiết
+17	Search Empty State	Không có kết quả phù hợp.	Gợi ý mở rộng bán kính, bỏ bớt điều kiện, đổi mode.	Thử lại
+18	Seat Detail	Màn convert chính.	23 chỗ còn trống, khả năng có chỗ, tiện ích, vibe, rảnh/bận/chờ, seat cluster, giá, review cộng đồng, tên quán.	Đặt ngay / Chỉ đường / Lưu yêu thích
+19	Location Detail Expand	Xem sâu hơn về địa điểm.	Ảnh, sơ đồ, nội quy, giờ mở cửa, bãi xe, lối vào.	Đặt chỗ
+20	Seat Cluster Detail	Xem chi tiết từng cụm chỗ.	Cluster name, capacity, remaining seats, suitability, pricing.	Chọn cluster
+21	Booking Setup	Thiết lập booking.	Ngày đặt, khung giờ, thời lượng, số người, loại chỗ, giá dự kiến.	Tiếp tục
+22	Booking Review	Xác nhận trước thanh toán.	Tóm tắt booking, chính sách huỷ, giữ chỗ, voucher, ví.	Thanh toán
+23	Payment Method	Chọn phương thức thanh toán.	Số dư ví ở đầu màn hình; số tiền phải trả; phương thức ví/thẻ/chuyển khoản/corporate.	Thanh toán ngay
+24	Booking Success	Xác nhận booking thành công.	Mã booking/QR, thời gian, location, chỉ đường, share.	Đi tới / Thêm lịch
+25	Walk-in QR Start	Bắt đầu phiên tại chỗ.	Scan QR bàn/zone, giá hiện tại, xác nhận bắt đầu.	Bắt đầu phiên
+26	Navigation Preview	Xem trước trước khi mở app bản đồ.	Địa chỉ, ETA, lối vào, phương tiện.	Mở bản đồ
+27	Location Arrival Guide	Hướng dẫn tới đúng khu/đúng cổng.	Lối vào, tầng, khu vực check-in.	Tôi đã đến
+28	Arrival Check-in Hint	Hướng dẫn ngay khi đến nơi.	Scan QR ở đâu, hỏi staff thế nào, lưu ý quy định.	Check-in
+29	Sessions Hub	Tab Phiên tổng.	Phiên đang diễn ra, sắp tới, lịch sử; empty state nếu chưa có.	Mở phiên
+30	Active Session	Trung tâm trong lúc ngồi.	Timer lớn, seat hiện tại, thời gian còn lại, nút gia hạn/đổi chỗ/gọi tiện ích/check-out.	Gia hạn / Đổi chỗ
+31	Upcoming Session Detail	Chi tiết phiên sắp tới.	Thời gian, QR, chỉ đường, đổi/hủy nếu được.	Đi tới
+32	Extend Session	Gia hạn phiên.	Các gói thêm giờ, giá thêm, thanh toán bằng ví.	Gia hạn ngay
+33	Seat Switch Reason	Chọn lý do đổi chỗ.	Yên tĩnh hơn, gần ổ điện hơn, riêng tư hơn, nhóm, đổi mood.	Tiếp tục
+34	Seat Switch Options	Danh sách chỗ có thể đổi.	Chỗ đề xuất, độ phù hợp, chênh lệch giá, khoảng cách di chuyển.	Chọn chỗ mới
+35	Seat Switch Confirmation	Xác nhận đổi chỗ.	Chỗ cũ/chỗ mới, ngang giá/cao hơn/thấp hơn, thu thêm/hoàn ví.	Xác nhận chuyển
+36	Session Checkout	Kết thúc phiên.	Thời lượng thực tế, chi phí, phụ phí, refund/chênh lệch.	Check-out
+37	Post-Session Rating	Đánh giá nhanh sau phiên.	Wifi, yên tĩnh, ổ điện, ghế, riêng tư, đúng mô tả.	Gửi đánh giá
+38	Detailed Review	Đánh giá chi tiết.	Nhận xét, tag, ảnh, chọn có quay lại hay không.	Đăng review
+39	Favorite Save Prompt	Hỏi lưu chỗ yêu thích.	Lưu và phân loại theo mục đích.	Lưu
+40	Session Summary	Tổng kết phiên.	Tổng giờ ngồi, streak tăng, gợi ý lần sau.	Xong
+41	Notifications Inbox	Tab Thông báo tổng.	Nhóm theo phiên, AI, chỗ yêu thích, thanh toán, hệ thống.	Mở thông báo
+42	Notification Detail	Chi tiết một thông báo.	Nội dung đầy đủ và CTA liên quan.	Thực hiện CTA
+43	Notification Settings	Cài đặt loại thông báo.	Bật/tắt phiên, AI, yêu thích, ưu đãi, thanh toán.	Lưu
+44	Me / Profile Dashboard	Tab Tôi tổng quan.	Avatar, tên, mô tả gu ngồi, hero card Streak + ví + yêu thích, shortcut tới Chỗ đã ngồi / Sở thích / Yêu thích / Ví / Đánh giá / Hỗ trợ.	Mở mục
+45	Places You’ve Sat	Lịch sử chỗ đã ngồi.	Gần đây, ngồi nhiều nhất, đánh giá cao nhất, CTA đặt lại.	Đặt lại / Chỉ đường
+46	Favorites	Danh sách chỗ yêu thích.	Nhóm theo mục đích, trạng thái còn chỗ hiện tại.	Đặt nhanh
+47	My Preferences	Sở thích của tôi cho AI.	Mục tiêu, tiện ích, vibe, giờ hay dùng, khu vực thường tìm.	Lưu
+48	Habit & Streak	Theo dõi thói quen sử dụng.	Streak hiện tại, pattern dùng, milestone.	Tiếp tục hành trình
+49	My Reviews	Đánh giá đã để lại.	Danh sách review, sửa/xoá.	Sửa đánh giá
+50	Wallet Entry	Điểm vào ví từ tab Tôi.	Số dư, giao dịch gần đây, nạp tiền, refund.	Mở ví
+51	Account Information	Thông tin tài khoản.	Tên, ảnh, email, SĐT, linked accounts.	Lưu
+52	Saved Locations	Vị trí đã lưu.	Nhà, công ty, trường, thêm mới/chỉnh sửa.	Lưu vị trí
+53	Privacy & AI Personalization	Quyền riêng tư và AI.	Bật/tắt cá nhân hoá, quyền vị trí, dùng lịch sử để gợi ý.	Lưu
+54	App Settings	Cài đặt chung.	Ngôn ngữ, theme, thông báo, trợ giúp, điều khoản, đăng xuất.	Lưu
+55	Wallet Main	Màn ví chi tiết.	Số dư, nạp tiền, giao dịch, refund credit.	Nạp tiền
+56	Wallet Top-up	Nạp tiền vào ví.	Số tiền hiển thị lớn; slider kéo số tiền; các mốc gợi ý; bên dưới có nhập tay; chọn phương thức nạp.	Xác nhận nạp
+57	Wallet Transaction History	Lịch sử giao dịch ví.	Nạp, thanh toán, refund, seat switch adjustments.	Mở giao dịch
+58	Wallet Transaction Detail	Chi tiết giao dịch ví.	Số tiền, loại giao dịch, liên kết booking/session, thời gian.	Xong
+59	Payment Failure / Retry	Xử lý lỗi thanh toán.	Lý do lỗi, thử lại, đổi phương thức, liên hệ hỗ trợ.	Thử lại
+60	Help Center	Trung tâm hỗ trợ.	FAQ, hướng dẫn booking, check-in, đổi chỗ, ví & hoàn tiền, chính sách và điều khoản người dùng.	Xem mục
+61	Contact Support	Liên hệ hỗ trợ.	Chat, email, hotline, gửi ticket.	Gửi hỗ trợ
+62	Report Issue	Báo sự cố.	Sai số chỗ, không check-in được, chỗ không đúng mô tả, tính tiền sai.	Gửi báo lỗi
+63	Permission Denied Recovery	Khôi phục khi user từ chối quyền.	Giải thích cần bật vị trí/camera/thông báo.	Mở cài đặt
+64	Force Update / System Status	Yêu cầu cập nhật hoặc thông báo hệ thống.	Phiên bản mới, trạng thái bảo trì, CTA cập nhật.	Cập nhật / Thử lại
+

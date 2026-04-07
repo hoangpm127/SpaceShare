@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Space Share",
+    "slug": "space-share",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A73E8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.spaceshare.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Space Share cần vị trí để tìm chỗ ngồi gần bạn.",
+        "NSCameraUsageDescription": "Space Share cần camera để quét mã QR check-in."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A73E8"
+      },
+      "package": "com.spaceshare.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-camera",
+      "expo-asset"
+    ]
+  }
+}

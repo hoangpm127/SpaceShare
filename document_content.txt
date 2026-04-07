@@ -1,0 +1,210 @@
+SPACE SHARE
+Tài liệu nghiệp vụ tổng thể v10 — Ready to Build
+Blueprint để AI / đội product / thiết kế / kỹ thuật có thể hiểu và xây app ngay
+1. Product Overview
+Space Share là nền tảng chỗ ngồi làm việc linh hoạt, dùng Camera AI và AI recommendation để định vị, đo tình trạng ghế trống realtime và gợi ý chỗ ngồi phù hợp nhất cho từng người dùng. Đơn vị lõi của sản phẩm là seat/seat cluster, không phải tên quán.
+1.1 Tầm nhìn
+Biến ghế trống tại coffee shop, nhà hàng và các không gian có chỗ ngồi thành hạ tầng chỗ ngồi linh hoạt của đô thị; giúp người dùng tìm đúng chỗ, doanh nghiệp tối ưu chi phí và đối tác tăng doanh thu trên từng mét vuông.
+1.2 Ý tưởng lõi
+• Biến ghế trống thành doanh thu tức thì theo seat-hour.
+• Biến văn phòng cố định thành ngân sách linh hoạt theo nhu cầu sử dụng thực.
+• Biến việc tìm chỗ làm việc thành trải nghiệm có thể đặt, có thể đo, có thể điều phối và có thể cá nhân hoá.
+1.3 Quyết định chiến lược đã chốt
+• Triết lý sản phẩm: seat-first, venue-second.
+• Thị trường khởi đầu: Hà Nội → TP.HCM → mở rộng tỉnh/thành khác.
+• Go-to-market: B2C-first; song song mở cổng B2B pilot có kiểm soát.
+• Discovery: người dùng có 2 cách tìm chỗ — Map và List/Stats.
+• AI và camera: occupancy-first, privacy-first, hạn chế lưu video, không nhận diện cá nhân.
+• Pricing giai đoạn đầu: seat-hour là lõi; combo đồ uống là lớp upsell.
+• Cung ứng: curated quality network trước, không marketplace đại trà ngay từ đầu.
+2. Vấn đề thị trường
+2.1 Với quán coffee / địa điểm đối tác
+• Công suất ghế trống biến động mạnh theo giờ nhưng doanh thu chủ yếu vẫn phụ thuộc đồ uống/đồ ăn.
+• Địa điểm thiếu hệ thống đo lường công suất chỗ ngồi, heatmap sử dụng và cơ chế bán seat-hour chuyên nghiệp.
+• Chủ quán khó biết khu vực nào nên đầu tư ổ điện, bàn lớn, vách ngăn hay phòng nhóm vì thiếu dữ liệu hành vi thực tế.
+2.2 Với doanh nghiệp / tổ chức
+• Chi phí mặt bằng và vận hành văn phòng là gánh nặng cố định trong khi hybrid work cần cấu trúc chi tiêu linh hoạt hơn.
+• Doanh nghiệp cần quản trị ngân sách seat-hour, policy theo người/phòng ban, báo cáo đối soát và khả năng minh bạch chi tiêu.
+• Không gian làm việc nên được phân phối theo đúng loại công việc: deep work, họp nhóm, gặp đối tác, brainstorm.
+2.3 Với người dùng cuối
+• Mất thời gian tìm chỗ; đến nơi có thể hết chỗ hoặc chỗ không đúng nhu cầu.
+• Cần tiết kiệm thời gian di chuyển tới văn phòng, tránh tắc đường và chọn không gian phù hợp hơn với nhịp sống hàng ngày.
+• Nhu cầu rất cụ thể như yên tĩnh, hút thuốc, pet-friendly, có ổ điện, 24/7, nhóm 4 người, riêng tư… chưa được đáp ứng thông minh.
+3. Định vị theo 4 nhóm đối tượng chính
+3.1 Người có nhu cầu sử dụng chỗ ngồi
+• Đây là nhóm nhu cầu trung tâm của sản phẩm, gồm sinh viên, freelancer, người đi làm, nhóm nhỏ và người dùng hybrid cần chỗ ngồi phù hợp theo thời điểm.
+• Giá trị cốt lõi với nhóm này là: tìm đúng chỗ nhanh hơn, thấy rõ số chỗ trống realtime, được AI gợi ý đúng nhu cầu và có thể đặt/chỉ đường/check-in/đổi chỗ mượt.
+• Trải nghiệm được thiết kế theo hướng seat-first: ưu tiên ghế phù hợp, tiện ích, khoảng cách, vibe và khả năng sử dụng thật hơn là chỉ xem tên quán.
+3.2 Chủ quán cafe
+• Đây là nhóm cung ứng chính của hệ sinh thái, bao gồm quán cafe độc lập, chuỗi cafe và các địa điểm có khu vực chỗ ngồi có thể khai thác theo seat-hour.
+• Giá trị cốt lõi với nhóm này là: biến ghế trống thành doanh thu mới, đo công suất theo thời gian thực, tối ưu quota ghế, giá, combo và quyết định đầu tư bằng dữ liệu.
+• Space Share giúp chủ quán nâng trải nghiệm địa điểm, tiếp cận tệp khách học tập/làm việc chất lượng hơn và tăng doanh thu chéo ngoài F&B truyền thống.
+3.3 Chủ doanh nghiệp / Phòng HR
+• Đây là nhóm khách hàng B2B sử dụng Space Share như một hạ tầng chỗ ngồi linh hoạt cho nhân sự, đặc biệt phù hợp với mô hình hybrid work, đội nhóm phân tán và SME/startup.
+• Giá trị cốt lõi với nhóm này là: chuyển chi phí văn phòng cố định thành ngân sách seat-hour linh hoạt, áp policy theo người/team/địa điểm và đối soát minh bạch.
+• Ngoài yếu tố chi phí, đây còn là công cụ nâng trải nghiệm làm việc cho nhân sự, tăng độ linh hoạt và hỗ trợ phân phối đúng không gian cho đúng loại công việc.
+3.4 Admin Software
+• Đây là nhóm quản trị vận hành và điều phối hệ thống phần mềm Space Share, bao gồm HQ Admin, vận hành nền tảng, kiểm soát dữ liệu, cấu hình business rule và giám sát toàn mạng lưới.
+• Giá trị cốt lõi với nhóm này là: quản lý tập trung toàn hệ thống, kiểm soát location/zone/camera/pricing/quota, theo dõi GMV–occupancy–health monitor và xử lý sự cố nhanh.
+• Admin Software là lớp điều hành giúp Space Share mở rộng có kiểm soát, tích luỹ dữ liệu, tối ưu network effect và biến nền tảng thành hệ điều phối chỗ ngồi đô thị.
+4. Giá trị xã hội & tác động dài hạn
+• Phân tán điểm làm việc gần nơi ở, góp phần giảm áp lực giao thông giờ cao điểm.
+• Tối ưu tài nguyên đô thị: ghế trống trở thành hạ tầng mềm thay vì lãng phí công suất.
+• Mở rộng cơ hội học tập/làm việc chất lượng hơn cho sinh viên, freelancer, dân văn phòng và đội nhóm phân tán.
+5. Mô hình sản phẩm
+Space Share vận hành theo tầng dữ liệu sau:
+• Location = quán/địa điểm đối tác.
+• Zone = khu vực bên trong location.
+• Seat cluster = nhóm chỗ ngồi tương tự trong một zone, là đơn vị discovery/booking chủ đạo của MVP.
+• Seat node = điểm chỗ ngồi logic cụ thể hơn, dùng cho AI recommendation và điều phối ở giai đoạn sâu hơn.
+5.1 Vì sao dùng seat cluster / seat node
+Không map cứng từng ghế vật lý ngay từ đầu vì layout ngoài đời thay đổi, camera khó hiệu chuẩn tuyệt đối và vận hành sẽ nặng. Seat cluster / seat node là điểm cân bằng giữa tính chính xác, khả năng rollout, mức độ cá nhân hoá và trải nghiệm booking.
+6. User Personas
+• Sinh viên / người học: Ưu tiên yên tĩnh, wifi tốt, giá vừa phải, gần trường hoặc gần nhà.
+• Freelancer / người làm việc cá nhân: Ưu tiên deep work, ổ điện, ánh sáng tốt, cảm hứng và khả năng đổi chỗ khi cần.
+• Người đi làm / hybrid worker: Ưu tiên gần nhà/gần công ty, đặt nhanh, đúng lịch, có chỉ đường và check-in mượt.
+• Nhóm nhỏ / startup team: Ưu tiên phòng nhóm, bàn lớn, viết bảng, máy chiếu, kiểm soát số người và thời lượng.
+• Office manager / HR: Cần policy, ngân sách, báo cáo và đối soát minh bạch cho nhân sự.
+7. Core Features
+8. Workflow nghiệp vụ tổng thể
+HQ Admin
+• Onboard đối tác và location mới.
+• Khai báo zone, seat type, pricing plan, quota và rule.
+• Giám sát sức khỏe camera/gateway, xử lý sự cố, đối soát thanh toán.
+Partner Owner / Manager
+• Xác nhận sơ đồ quán và zone.
+• Quản lý quota giữa khách tự do và seat booking.
+• Theo dõi heatmap, voucher, review và nâng cấp tiện ích.
+Người dùng B2C
+• Mở app → chọn Map hoặc List → lọc → xem chỗ → đặt/đi ngay → check-in → làm việc → đổi chỗ nếu cần → check-out → đánh giá.
+Doanh nghiệp B2B
+• Tạo company account, thêm nhân sự, áp policy và ngân sách, theo dõi báo cáo.
+• Nhân sự đặt chỗ như B2C nhưng thanh toán bằng corporate wallet/policy.
+Field Ops
+• Khảo sát, lắp camera/gateway, calibration, test sai số, go-live, bảo trì theo SLA.
+Product / Dev / Data
+• Phát triển app user, partner portal, enterprise console, occupancy service; QA no-show/refund/seat switch; theo dõi metric và iterate AI.
+9. Mobile App Information Architecture
+Bottom navigation chính thức:
+• Trang chủ
+• Tìm Chỗ (Map)
+• Phiên
+• Thông báo
+• Tôi
+10. Catalogue 64 màn hình
+Bảng dưới đây là inventory chính thức của app Space Share. Mỗi màn hình nêu mục tiêu, nội dung chính và CTA để AI/dev có thể dựng luồng và component ngay.
+11. Luồng người dùng chính
+Luồng A — Khám phá và đặt chỗ
+• Home → Tìm Chỗ hoặc Quanh đây → Map/List → Seat Detail → Booking Setup → Booking Review → Payment → Booking Success → Navigation → Check-in.
+Luồng B — Walk-in
+• Home/Map → Chỉ đường → đến location → Walk-in QR Start → Active Session → Checkout → Rating.
+Luồng C — Đổi chỗ
+• Active Session → Seat Switch Reason → Seat Switch Options → Seat Switch Confirmation → cập nhật chỗ mới → tiếp tục phiên.
+Luồng D — Tái sử dụng thói quen
+• Home / Tôi → Chỗ đã ngồi / Chỗ yêu thích → xem availability hiện tại → đặt lại nhanh.
+12. Business Rules cốt lõi
+• Seat discovery ưu tiên số chỗ, tiện ích, khoảng cách, trạng thái và fit score trước tên quán.
+• Người dùng có 2 cách tìm chỗ: Map và List/Stats; cả hai đều dẫn về cùng inventory seat cluster.
+• Map Search là màn chính; bộ lọc nâng cao mở dưới dạng bottom sheet trên map.
+• Booking hỗ trợ đặt trước hoặc walk-in; với walk-in, QR tại bàn/zone là điểm bắt đầu phiên.
+• Seat Switch chỉ áp dụng khi session đang active, trong cùng location ở MVP, tối đa 2 lần/phiên.
+• Nếu đổi chỗ ngang giá: chỉ cần xác nhận; nếu cao hơn: bù phần chênh lệch từ ví; nếu thấp hơn: hoàn vào ví.
+• Space Wallet là phương thức thanh toán nhanh mặc định; refund nhỏ ưu tiên hoàn về ví.
+• Camera AI chỉ dùng để suy luận occupancy và hỗ trợ điều phối; hạn chế lưu video, không nhận diện cá nhân.
+13. System Architecture
+Frontend
+• Mobile app iOS/Android hoặc cross-platform Flutter/React Native.
+• Partner Portal web.
+• HQ Admin web console.
+Backend services
+• Auth service.
+• User/Profile service.
+• Inventory & Seat Availability service.
+• Booking/Session service.
+• Wallet/Payment service.
+• Notification service.
+• Review/Favorite service.
+• Partner/Location service.
+AI / Data
+• Occupancy inference service từ camera/gateway.
+• Recommendation engine (distance + fit + availability + price + history).
+• Analytics pipeline cho heatmap, conversion, retention, supply performance.
+Infra
+• Cloud-native; object storage, relational DB, cache, queue, monitoring, alerting.
+• Gateway/camera edge layer cho partner locations.
+14. Database Design (khung entity)
+• User: user_id, name, phone, email, persona, home_location, work_location, preference_profile_id
+• Location: location_id, partner_id, name, address, lat, lng, open_hours, rules, amenities
+• Zone: zone_id, location_id, name, type, capacity, camera_id, noise_profile
+• SeatCluster: cluster_id, zone_id, display_name, capacity_total, available_count, busy_count, waiting_count, amenity_tags, vibe_tags, map_lat, map_lng
+• Booking: booking_id, user_id, location_id, cluster_id, booking_date, start_time, end_time, status, payment_status
+• Session: session_id, booking_id, current_cluster_id, checkin_at, checkout_at, switch_count, status
+• SeatSwitchRequest: switch_request_id, session_id, from_cluster_id, to_cluster_id, delta_amount, status, confirmation_deadline
+• Wallet: wallet_id, user_id, balance, status
+• WalletLedger: ledger_id, wallet_id, type, amount, related_booking_id, related_session_id, created_at
+• Review: review_id, user_id, location_id, cluster_id, wifi_score, noise_score, seat_score, privacy_score, comment
+• Favorite: favorite_id, user_id, location_id, cluster_id, purpose_tag
+• Notification: notification_id, user_id, type, payload, read_at
+• OccupancyEvent: event_id, location_id, zone_id, cluster_id, timestamp, available_count, confidence_score
+15. API Surface (gợi ý để build)
+• POST /auth/login
+• POST /auth/verify-otp
+• GET /home/feed
+• GET /search/map
+• GET /search/list
+• GET /locations/{id}
+• GET /clusters/{id}
+• POST /bookings
+• GET /bookings/{id}
+• POST /sessions/start
+• GET /sessions/{id}
+• POST /sessions/{id}/extend
+• GET /sessions/{id}/switch-options
+• POST /sessions/{id}/switch-request
+• POST /switch-requests/{id}/confirm
+• POST /wallet/top-up
+• GET /wallet/balance
+• GET /wallet/transactions
+• GET /notifications
+• POST /reviews
+• GET /me/preferences
+• PUT /me/preferences
+16. KPI & Product Metrics
+Acquisition & Discovery
+• Map open rate
+• List open rate
+• Filter usage rate
+• Time to first relevant result
+• Navigation click-through rate
+Supply & Conversion
+• Available seats per radius
+• Booking conversion
+• Walk-in start rate
+• Arrival-to-checkin success
+• No-show rate
+Session Quality
+• Average session duration
+• Seat switch usage rate
+• Session extension rate
+• Post-session rating score
+Retention
+• D1/D7/D30 retention
+• Favorite save rate
+• Repeat booking rate
+• Streak continuation rate
+Finance
+• Wallet top-up rate
+• Average wallet balance
+• GMV
+• Take rate revenue
+• Refund dispute rate
+17. Roadmap đề xuất
+Phase 1 — MVP
+• Map/List discovery, booking, walk-in, session, wallet, review, favorites, 64-screen mobile baseline.
+• Curated supply tại Hà Nội, 20–50 locations chất lượng cao.
+Phase 2 — Growth
+• AI recommendation sâu hơn, seat switch, loyalty/streak gamification, enterprise pilot, partner analytics tốt hơn.
+Phase 3 — Scale
+• Mở TP.HCM, dynamic pricing, seat node granularity sâu hơn, multi-city operations, advanced B2B governance.
+18. Kết luận triển khai
+Bản tài liệu này được viết để AI và đội xây dựng có thể hiểu ngay Space Share là gì, vì sao thị trường cần, inventory được mô hình hóa ra sao, người dùng đi qua 64 màn hình thế nào và cần build những service nào để ứng dụng vận hành. Đây là bản đủ chi tiết để bắt đầu thiết kế UX/UI, lập backlog kỹ thuật, xây database, mở API và triển khai MVP có kiểm soát.
